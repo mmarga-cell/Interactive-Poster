@@ -2,7 +2,7 @@
 // =================================================
 // ✅ ➊ Paste your model URL
 // =================================================
-   const URL = "https://teachablemachine.withgoogle.com/models/O8nRAU2f0/";
+   const URL = "https://teachablemachine.withgoogle.com/models/yV-o9cExk/";
 
 
 // =================================================
@@ -91,28 +91,63 @@
       // ✅ ➌ Apply _____ when a specific model is detected
       // =================================================
       if (maxIndex === 0) {
-         document.querySelector("#mainText1").className = "variable1";
-        document.querySelector("#mainText2").className = "variable1";
-        document.querySelector("#mainText2").textContent = "Feb 27";
-      } 
-      else if (maxIndex === 1) {
-         document.querySelector("#mainText1").className = "variable2";
-        document.querySelector("#mainText2").className = "variable2";
-        document.querySelector("#mainText2").textContent = "Friday";
-        document.querySelector("#image1").src = "./img/morakana_cumulus.png";
-        document.querySelector("#image1").style.bottom = "200px";
-        document.querySelector("#image1").style.left = "200px";
+      document.querySelector("#mainText1").className = "variable1";
+        document.querySelector("#mainText3").className = "variable1";
+        document.querySelector("#mainText3").textContent = "02.27.2026";
+        document.querySelector("#image1").src = "img/OTTO1573s.jpg";
+        document.querySelector("#image1").style.bottom = "500px";
+        document.querySelector("#image1").style.left = "30px";
         document.querySelector("#image1").style.rotate = "20deg";
       } 
+      else if (maxIndex === 1) {
+      document.querySelector("#mainText1").className = "variable1";
+        document.querySelector("#mainText4").className = "variable1";
+        document.querySelector("#mainText4").textContent = "at 4:30pm";
+        document.querySelector("#image2").src = "img/DeepTalk5000.png";
+        document.querySelector("#image2").style.bottom = "500px";
+        document.querySelector("#image2").style.left = "250px";
+        document.querySelector("#image2").style.rotate = "-20deg";
+
+      } 
       else if (maxIndex === 2) {
+      document.querySelector("#mainText1").className = "variable1";
+        document.querySelector("#mainText2").className = "variable1";
+        document.querySelector("#mainText2").textContent = "Creative Coder";
+        document.querySelector("#image3").src = "img/morakana_cumulus.png";
+        document.querySelector("#image3").style.bottom = "100px";
+        document.querySelector("#image3").style.left = "60px";
+        document.querySelector("#image3").style.rotate = "30deg";
+
+      }
+      else if (maxIndex === 3) {
+      document.querySelector("#mainText1").className = "variable1";
+        document.querySelector("#mainText5").className = "variable1";
+        document.querySelector("#mainText5").textContent = "Graphic Designer";
+         document.querySelector("#image4").src = "img/tiri_oracle2.jpg";
+        document.querySelector("#image4").style.bottom = "250px";
+        document.querySelector("#image4").style.left = "900px";
+        document.querySelector("#image4").style.rotate = "-20deg";
+      }
+      else if (maxIndex === 4) {
+         document.querySelector("#mainText1").className = "variable2";
+         document.querySelector("#mainText6").className = "variable1";
+         document.querySelector("#mainText6").textContent = "Educator";
+         document.querySelector("#image5").src = "img/doppelganger_2022-1.jpg";
+        document.querySelector("#image5").style.bottom = "300px";
+        document.querySelector("#image5").style.left = "1200px";
+        document.querySelector("#image5").style.rotate = "20deg";
+        
+      }
+      else if (maxIndex === 5) {
          document.querySelector("#mainText1").className = "variable1";
-        document.querySelector("#mainText2").className = "variable2";
-        document.querySelector("#mainText2").textContent = "4:30 PM";
-        document.querySelector("#image2").src = "./img/morakana_deeptalking.jpg";
-        document.querySelector("#image2").style.top = "100px";
-        document.querySelector("#image2").style.left = "1000px";
-        document.querySelector("#image2").style.rotate = "20deg";
-}
+         document.querySelector("#mainText6").className = "variable1";
+         document.querySelector("#mainText6").textContent = "Educator";
+         document.querySelector("#image5").src = "img/doppelganger_2022-1.jpg";
+        document.querySelector("#image5").style.bottom = "300px";
+        document.querySelector("#image5").style.left = "1200px";
+        document.querySelector("#image5").style.rotate = "20deg";
+        location.reload();
+      }
 
       } 
 
